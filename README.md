@@ -1,3 +1,5 @@
+![Career Agent — Search. Apply. Track.](banner.png)
+
 # Career Agent
 
 A reusable AI agent prompt for personalized job searches, tailored résumés and cover letters, application tracking, and proactive career support.
