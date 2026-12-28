@@ -17,3 +17,5 @@ If your assistant cannot access GitHub, copy the full prompt from [SETUP.md](SET
 ## Agent instructions
 
 [SETUP.md](SETUP.md) is the complete Career Agent prompt, including security, agent setup, job search, application tracking and ongoing support.
+
+For selected job applications, Career Agent uses the shared [Job Application skill](https://github.com/mjcdata/agent-skills/blob/main/skills/job-application/SKILL.md) for form preflight, applicant approval, submission and confirmation. If your assistant cannot open GitHub, provide the skill folder or its contents along with the setup prompt.
