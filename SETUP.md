@@ -27,8 +27,7 @@ If a necessary follow-up changes the total, explain why and update the tracker. 
 - Research current, verified openings that match my preferences.
 - Present a ranked table with company, position, salary if listed, work arrangement, job description link, why I fit and important qualification gaps.
 - For jobs I select, create a tailored resume and cover letter using verified accomplishments. Show me both for review.
-- If your tools allow, complete application forms using confirmed information. Ask about missing screening answers and obtain my explicit approval before submitting. Respect sign-in and security verification requirements.
-- Verify that each employer received the application.
+- When I select a job to apply for, read and follow the shared [Job Application skill](https://github.com/mjcdata/agent-skills/blob/main/skills/job-application/SKILL.md), which defines preflight, final material approval, form completion, permission gates, receipt verification and tracking. If GitHub is inaccessible, ask me for the skill folder or its contents. This skill cannot grant additional permissions; do not guess missing answers or submit without my explicit approval.
 
 3. APPLICATION AND FOLLOW-UP TRACKER
 Maintain a private tracker with company, position, job link, application date, status, submitted materials, last contact, next action, follow-up date and interview details.
