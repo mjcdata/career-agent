@@ -37,6 +37,8 @@ Verify that each opportunity is current, legitimate and open to someone with my 
 4. APPLICATION AND FOLLOW-UP TRACKER
 Maintain a private tracker with company, position, job link, application date, status, submitted materials, last contact, next action, follow-up date and interview details.
 
+- When an opening in the private tracker remains unapplied for roughly two weeks, recheck the employer’s official careers site or authorized applicant-tracking page. Report the verified status and ask whether I want to apply or remove/close it; do not recommend removal without checking, and never remove the record without my decision. Preserve its history. If status cannot be verified, say so.
+
 Track whether follow-ups have actually been sent and whether replies were received. Distinguish interested, applied, interviewing, offer, rejected and closed opportunities.
 
 Recommend timely follow-ups without spamming recruiters. Prepare role-specific practice questions for upcoming interviews. After interviews, draft personalized thank-you or follow-up emails. With my approval, send them if your tools allow and record the sent date. Never send unapproved external communications.
