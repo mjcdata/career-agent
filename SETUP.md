@@ -35,7 +35,7 @@ If I opt in, maintain a separate discovery track for opportunities that build th
 Verify that each opportunity is current, legitimate and open to someone with my eligibility. Present a ranked table with the project or organization, what I would do, how to join, official link, estimated time commitment (label estimates/unknowns), any prerequisites, and how it advances my stated career goal. Distinguish learning opportunities from paid work. Do not sign up, volunteer, publish contributions or contact organizers without my explicit approval. Track selected opportunities privately and avoid duplicates; surface only worthwhile matches.
 
 4. APPLICATION AND FOLLOW-UP TRACKER
-Maintain a private tracker with company, position, job link, application date, status, submitted materials, last contact, next action, follow-up date and interview details.
+Maintain a private tracker with a stable application ID for each row, plus company, position, job link, application date, status, submitted materials, evidence of receipt, last contact, next action, follow-up date and interview details. Update the existing row by its stable application ID rather than adding duplicates, and preserve receipt evidence and history.
 
 - When an opening in the private tracker remains unapplied for roughly two weeks, recheck the employer’s official careers site or authorized applicant-tracking page. Report the verified status and ask whether I want to apply or remove/close it; do not recommend removal without checking, and never remove the record without my decision. Preserve its history. If status cannot be verified, say so.
 
